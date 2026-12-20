@@ -103,20 +103,20 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 ## 🥉🥈🥇 Bonus (nepovinný)
 
 ### 🥉 Části tabulky
-- [ ] Rozděl tabulku na hlavičku `<thead>`, tělo `<tbody>` a patičku `<tfoot>` (do patičky se hodí třeba součet, průměr nebo poznámka)
+- [x] Rozděl tabulku na hlavičku `<thead>`, tělo `<tbody>` a patičku `<tfoot>` (do patičky se hodí třeba součet, průměr nebo poznámka)
 
 > 📖 [Struktura tabulky (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Table_accessibility)
 
 ### 🥈 Odkazy v rámci stránky
-- [ ] Na delší stránce vytvoř obsah s odkazy, které skočí na konkrétní místo stránky (pomocí atributu `id`)
-- [ ] Na konci stránky přidej odkaz **„Zpět nahoru“**
+- [x] Na delší stránce vytvoř obsah s odkazy, které skočí na konkrétní místo stránky (pomocí atributu `id`)
+- [x] Na konci stránky přidej odkaz **„Zpět nahoru“**
 
 > 📖 [Odkazy na části dokumentu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links#linking_to_specific_parts_of_a_document)
 
 ### 🥇 Vlastní chybová stránka 404
-- [ ] Vytvoř soubor `404.html`, který se zobrazí, když někdo zadá adresu stránky, která na tvém webu neexistuje
-- [ ] Stránka má stejnou navigaci jako ostatní a odkaz zpět na úvod
-- [ ] Vyzkoušej to na GitHub Pages: za adresu svého webu napiš třeba `/neexistuje.html`
+- [x] Vytvoř soubor `404.html`, který se zobrazí, když někdo zadá adresu stránky, která na tvém webu neexistuje
+- [x] Stránka má stejnou navigaci jako ostatní a odkaz zpět na úvod
+- [x] Vyzkoušej to na GitHub Pages: za adresu svého webu napiš třeba `/neexistuje.html`
 
 > 📖 [Vlastní stránka 404 pro GitHub Pages (GitHub Docs)](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site)
 
