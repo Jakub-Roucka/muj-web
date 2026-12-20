@@ -59,8 +59,8 @@
 ### Validace
 Prohlížeč ti zobrazí stránku, i když je v ní chyba. Jiné prohlížeče, vyhledávače nebo čtečky pro nevidomé si s ní ale nemusí poradit. Proto se HTML kontroluje **validátorem**.
 
-- [ ] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
-- [ ] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
+- [x] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
+- [x] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
 
 ---
 
@@ -124,9 +124,9 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 
 ## 🏁 Odevzdání
 
-- [ ] Všechny body základu a challenge jsou odškrtnuté
-- [ ] Vše je commitnuté a pushnuté na GitHub
-- [ ] Web běží na GitHub Pages
+- [x] Všechny body základu a challenge jsou odškrtnuté
+- [x] Vše je commitnuté a pushnuté na GitHub
+- [x] Web běží na GitHub Pages
 - [ ] Poslední commit je označený tagem `v1`
 
 Jak vytvořit tag ve VS Code najdeš v [návodu](00-navod-github.md#️-označení-verze-tagem-konec-milníku).
